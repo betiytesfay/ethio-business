@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "eBizRec - Ethio-Suggestion",
+    "slug": "ethio-suggestion",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": {
+      "backgroundColor": "#14365c"
+    },
+    "scheme": "ethiosuggestion",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ebizrec.ethiosuggestion"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#14365c"
+      },
+      "package": "com.ebizrec.ethiosuggestion"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "e893a839-f17a-4f1a-8f30-96d2bd22e05a"
+      }
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "enableProguardInReleaseBuilds": true,
+            "enableShrinkResourcesInReleaseBuilds": true,
+            "buildArchs": ["arm64-v8a", "armeabi-v7a"]
+          }
+        }
+      ]
+    ]
+  }
+}
