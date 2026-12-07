@@ -154,7 +154,7 @@ export const LEASE_FINANCING_SECTIONS: LeaseFinancingSection[] = [
   {
     id: 'sectors',
     title: 'የሊዝ ፋይናንሲንግ የሚሰጣቸው የስራ ዘርፎች',
-    icon: 'git-network-outline',
+    icon: 'git-network',
     intro: 'የኢትዮጵያ ልማት ባንክ በአሁኑ ጊዜ የመንግስትን የትኩረት አቅጣጫን መሠረት በማድረግ ለሚቋቋሙ አነስተኛና መካከለኛ ኢንተርፕራይዞች የካፒታል ዕቃዎች ኪራይ /የሊዝ ፋይናንስ/ አገልግሎት እንዲሰጥ ከመንግሥት ከፍተኛ ኃላፊነት ተሰጥቶታል። በዚህም መሠረት ባንኩ የሚከተሉትን ዓላማዎች የሚያሳኩ ኢንተርፕራይዞችን የካፒታል ዕቃ ኪራይ ፋይናንስ ያደርጋል፡',
     points: [
       'የመዋቅራዊ ሽግግር (ትራንስፎርሜሽን) ዓላማዎችን የሚደግፉ',
@@ -168,7 +168,7 @@ export const LEASE_FINANCING_SECTIONS: LeaseFinancingSection[] = [
   {
     id: 'under-10m',
     title: 'እስከ 10 ሚሊዮን የሊዝ ፋይናንሲንግ',
-    icon: 'wallet-outline',
+    icon: 'wallet',
     intro: 'ከ 10 ሚሊዮን ብር እና ከዚያ በታች የካፒታል ዕቃ ኪራይ አገልግሎት ለሚጠይቁ አነስተኛ እና መካከለኛ ኢንተርፕራይዞች የንግድ ዕቅድ ይዘት፤',
     subsections: [
       {
@@ -185,7 +185,7 @@ export const LEASE_FINANCING_SECTIONS: LeaseFinancingSection[] = [
   {
     id: 'over-10m',
     title: 'ከ 10 ሚሊዮን ብር በላይ የሊዝ ፋይናንሲንግ',
-    icon: 'trending-up-outline',
+    icon: 'trending-up',
     intro: 'ከ 10 ሚሊዮን ብር በላይ የካፒታል ዕቃ ኪራይ አገልግሎት ለሚጠይቁ አነስተኛ እና መካከለኛ ኢንተርፕራይዞች የፕሮጀክት አዋጭነት ጥናት ይዘት፤\n\nየፕሮጀክቱ የአዋጭነት ጥናት ፈቃድ ባላቸው አማካሪ ድርጅቶች የተዘጋጀ መሆን ያለበት ሲሆን የጥናቱ ዋና ይዘት ቢያንስ የሚከተሉትን ማካተት ይኖርበታል፡-',
     subsections: [
       {
@@ -202,7 +202,7 @@ export const LEASE_FINANCING_SECTIONS: LeaseFinancingSection[] = [
   {
     id: 'addis-capital',
     title: 'የሊዝ ፋይናንስና ብድር (አዲስ የካፒታል ዕቃ)',
-    icon: 'business-outline',
+    icon: 'business',
     intro: 'በዚህ ዘመን ኢንዳስትሪ በካፒታል እጥረት ምክንያት ያሰብነውን የማኑፋክቸሪንግ ስራ ላለመስራት ምክንያት መሆኑ የቀረ ይመስላል። አዲስ የካፒታል ዕቃ ፋይናንስ ንግድ ሥራ አክሲዮን ማኅበር ዓላማ አድርጎ የተነሳው በልዩ ልዩ የኢንቨስትመንት መስኮች ለመሳተፍ ፍላጎት፣ ዕውቀት እና ሙያ ኖሯቸው በካፒታል እጥረት ምክንያት መሥራት ላልቻሉ ኢንተርፕራይዞች የተወሰነ የጊዜ ገደብና ቅድመ ሁኔታዎች አስቀምጦ የካፒታል ዕቃን በማቅረብ (በሟሟላት) የፋይናንስ እጥረታቸውን መቅረፍ ነው።',
     points: [
       'ለመጀመሪያ ጊዜ በተዘጋጀው የሊዝ የፋይናንስ ስርዓት የካፒታል ዕቃዎች ኪራይ አገልግሎት ሂደት ተጠቃሚ በመሆን የካፒታል እቃ ባለቤት መሆን ይቻላል።',

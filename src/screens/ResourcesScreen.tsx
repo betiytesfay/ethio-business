@@ -33,42 +33,62 @@ export const ResourcesScreen: React.FC = () => {
     setExpandedLeaseId(prev => (prev === id ? null : id));
   };
 
-  // Squircle icon configuration matching user's reference image
+  // Distinct solid filled icon per institution ID
+  const getInstitutionIcon = (id: number): any => {
+    switch (id) {
+      case 1:
+        return 'wallet';      // Nisir MFI
+      case 2:
+        return 'business';    // Development Bank of Ethiopia (DBE)
+      case 3:
+        return 'people';      // Peace MFI (women & youth focus)
+      case 4:
+        return 'leaf';        // Wasasa MFI (agro-processing)
+      case 5:
+        return 'briefcase';   // Addis Credit & Saving
+      case 6:
+        return 'trending-up'; // Harbu MFI (value-added growth)
+      default:
+        return 'wallet';
+    }
+  };
+
+  // Squircle icon configuration matching each institution's distinct icon
   const squircleInstitutions: SquircleItem[] = [
     {
       id: 1,
       label: 'ንስር (Nisir)',
-      icon: 'phone-portrait-outline',
+      icon: getInstitutionIcon(1),
       institution: INSTITUTIONS[0],
     },
     {
       id: 2,
       label: 'ልማት ባንክ',
-      icon: 'card-outline',
+      icon: getInstitutionIcon(2),
       institution: INSTITUTIONS[1],
     },
     {
       id: 3,
       label: 'ፒስ (Peace)',
-      icon: 'swap-horizontal-outline',
+      icon: getInstitutionIcon(3),
       institution: INSTITUTIONS[2],
     },
     {
-      id: 4,
+      id: 5,
       label: 'አዲስ ብድር',
-      icon: 'bag-handle-outline',
+      icon: getInstitutionIcon(5),
       institution: INSTITUTIONS[4],
     },
     {
-      id: 5,
+      id: 4,
       label: 'ዋሳሳ (Wasasa)',
-      icon: 'leaf-outline',
+      icon: getInstitutionIcon(4),
       institution: INSTITUTIONS[3],
     },
     {
       id: 6,
       label: 'ሃርቡ (Harbu)',
-      icon: 'trending-up-outline',
+      icon: getInstitutionIcon(6),
       institution: INSTITUTIONS[5],
     },
   ];
@@ -194,7 +214,7 @@ export const ResourcesScreen: React.FC = () => {
                         ]}
                       >
                         <Ionicons
-                          name={inst.type === 'bank' ? 'business-outline' : 'wallet-outline'}
+                          name={getInstitutionIcon(inst.id)}
                           size={18}
                           color={isExpanded ? THEME.colors.accent : THEME.colors.primary}
                         />
@@ -402,7 +422,7 @@ export const ResourcesScreen: React.FC = () => {
             {COMMERCIAL_LAWS.map(law => (
               <View key={law.id} style={styles.card}>
                 <View style={styles.cardHeaderRow}>
-                  <Ionicons name="document-text-outline" size={20} color={THEME.colors.primary} />
+                  <Ionicons name="document-text" size={20} color={THEME.colors.primary} />
                   <View style={{ flex: 1 }}>
                     <Text style={styles.cardTitle}>{law.title}</Text>
                     {law.referenceNumber ? (
@@ -557,7 +577,7 @@ const styles = StyleSheet.create({
     width: 36,
     height: 36,
     borderRadius: 10,
-    backgroundColor: '#f1f5f9',
+    backgroundColor: '#eff6ff',
     alignItems: 'center',
     justifyContent: 'center',
   },

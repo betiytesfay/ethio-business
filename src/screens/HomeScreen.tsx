@@ -99,7 +99,7 @@ export const HomeScreen: React.FC = () => {
             activeOpacity={0.85}
           >
             <View style={styles.guideIconCircle}>
-              <Ionicons name="document-text-outline" size={16} color={THEME.colors.primary} />
+              <Ionicons name="document-text" size={16} color={THEME.colors.primary} />
             </View>
             <Text style={styles.guideCardTitle}>የቢዝነስ ፕላን</Text>
             <Ionicons name="chevron-forward" size={15} color="#94a3b8" />
